@@ -1,0 +1,82 @@
+h1{
+    color: maroon ;
+}
+
+.post{
+    background-color: blanchedalmond ;
+}
+
+.user{
+    font-style: normal;
+      font-weight: bold;
+}
+.btn{
+     background-color:rgb(167, 21, 21);
+     color: aliceblue;
+     display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+a.btn:hover {
+  background-color: rgb(95, 21, 21); /* hover effect */
+}
+
+body {
+  background-color: #f8f9fa;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.post-card {
+  max-width: 600px;
+  margin: 80px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 25px;
+}
+
+.post-card h2 {
+  font-weight: 600;
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: maroon; /* Quora accent */
+  text-align: center;
+}
+
+textarea {
+  resize: none;
+}
+
+.btn-quora {
+  background-color: maroon;
+  color: #fff;
+  font-weight: 500;
+}
+
+.btn-quora:hover {
+  background-color: #a00000;
+  color: #fff;
+}
+
+.text-maroon {
+  color: maroon;
+}
+
+.post-detail {
+  max-width: 700px;
+  margin: auto;
+}
+
+    .bg-maroon {
+      background-color: maroon !important;
+    }
+    .navbar .nav-link {
+      color: #fff !important;
+    }
+    .navbar .nav-link:hover {
+      text-decoration: underline;
+    }
